@@ -1,0 +1,96 @@
+/* Theme for user1: Soft pastel elegance */
+body.theme-user1 {
+    background: linear-gradient(135deg, #ffe6f0 0%, #fff1f8 60%, #f5f0ff 100%);
+    color: #4a2c3a;
+}
+
+body.theme-user1 .card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255, 182, 208, 0.6);
+    box-shadow: 0 12px 30px rgba(210, 150, 190, 0.25);
+}
+
+body.theme-user1 .btn-primary {
+    background: linear-gradient(135deg, #f78ca0, #f7a1c4);
+    border: none;
+}
+
+body.theme-user1 .btn-outline-secondary {
+    border-color: rgba(186, 132, 163, 0.7);
+    color: #7b4a66;
+}
+
+body.theme-user1 .badge {
+    background: rgba(219, 138, 170, 0.9);
+    color: #fff;
+}
+
+body.theme-user1 .header-logo img {
+    filter: drop-shadow(0 0 10px rgba(255, 192, 216, 0.7));
+}
+
+body.theme-user1 .floating-message {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 10px 16px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 140, 180, 0.6);
+    box-shadow: 0 10px 30px rgba(255, 160, 190, 0.35);
+    font-weight: 600;
+    color: #5c2a44;
+    z-index: 9999;
+    animation: floatUp 10s ease-in-out;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(30px); opacity: 0; }
+    20% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { transform: translateY(-10px); opacity: 0; }
+}
+
+/* Theme for user2: Cyberpunk / sci-fi */
+body.theme-user2 {
+    background: #04050b;
+    color: rgba(180, 255, 255, 0.9);
+}
+
+body.theme-user2 .card {
+    background: rgba(5, 12, 25, 0.82);
+    border: 1px solid rgba(0, 255, 255, 0.35);
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.18);
+}
+
+body.theme-user2 .btn-primary {
+    background: linear-gradient(135deg, #00f1ff, #2a2cff);
+    border: 1px solid rgba(0, 255, 255, 0.6);
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.35);
+}
+
+body.theme-user2 .btn-outline-secondary {
+    border-color: rgba(0, 255, 255, 0.5);
+    color: rgba(180, 255, 255, 0.9);
+}
+
+body.theme-user2 .badge {
+    background: rgba(0, 255, 255, 0.35);
+    color: #000;
+}
+
+body.theme-user2 .header-logo img {
+    filter: drop-shadow(0 0 18px rgba(0, 255, 255, 0.6));
+}
+
+body.theme-user2 .glow {
+    text-shadow: 0 0 15px rgba(0, 255, 255, 0.7);
+}
+
+body.theme-user2 .terminal-box {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    padding: 16px;
+    font-family: "Share Tech Mono", monospace;
+    color: rgba(0, 255, 255, 0.85);
+}

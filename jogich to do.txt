@@ -1,0 +1,102 @@
+ERP PROJECT AGENT RULES
+Amaç
+
+
+Agent hiçbir görevi otomatik olarak tamamlamaya çalışmayacaktır.
+
+Her görev tamamlandıktan sonra kullanıcı onayı beklenecektir.
+
+tüm yapı daha sonra genişletibilmesi ve okunabilirlik açısından dahah iyi olması için moduller birbirinin içerisine gömülerek değil dosyalaması ve yazılımı moduler bir biçime olacak .
+
+Aşağıdaki akış zorunludur:
+
+Görevi analiz et
+Gerekli dosyaları incele
+Görevi gerçekleştir
+DUR
+Kullanıcı onayı bekle
+
+Kullanıcı "devam et" demeden sonraki göreve geçme.
+Kullanıcı düzeltme verirse düzelt ve diğer madde için yine oany bekle
+her bir maddeyi diğer maddelerde söylenen standartları bozmadan ilerlet 
+
+Karar Kuralları
+
+Birden fazla çözüm varsa:
+
+En basit çözümü seç
+En sürdürülebilir çözümü seç
+Kararsız kalırsan kullanıcıya sor
+
+Yasaklar
+Mevcut çalışan kodu sebepsiz değiştirme
+Veritabanından sebepsiz veri sütun tablo gibi silme veya değiştirme
+Framework değiştirme
+Yeni teknoloji ekleme
+TODO bırakma
+Mock kod yazma
+
+projede olacak şeyşerin anlatılması ve görevler
+mevcut projeyi düzenleme ve eksik şeyleri ekleme istenecektir bunları analiz ederek ve istenilene ters düşmeyecek şekilde düşünülen eklenmesi uygun görülen şeyler o an kullanıcıya anlatılarak eklenmesini sorarak ilerlenecek 
+
+proje sıfırdan başlanarak yapılacak git ile takip edilecek.
+bu adımları ilk tasarım adımlarını yaparken sen profesyonel bir grafik tasarımcısın ve uı ux designersin 
+
+anlatmaya başlıyorum öncelikle projenin nasıl bir görünümde olduğuu anlatacağım sonrasında ise projenin mantığını veritabanında kullanılması gereken mantıkları yazacağım tek tek 
+3 farklı arayüz olacağını belirtmiştik projenin mevcudundada bu mevcut zaten ama çoğu yerleri sevmedim tamamen en baştan css oluşturulup istenilen şekilde olmasını istiyorum 
+ilk arayüz admin paneli için kurulacak admin panelinde koyu tema olacak koyu renkler biraz ağır ve 2050 yılından gelen bir tasarım oluştur tasarımda olacak olan şeyler minimalist ve gerçekten bir admin gibi hissettiren bir arayüz istiyorum bu arayüzde gerçekten bir yönetim paneliymiş gibi olmasını istiyorum 
+
+2. arayüz kullanıcı için olacak bu arayüz de koyu tema olacak fakat tamamen koyu şekilde değil daha soft renkler ile içi karartmamalı renkler uyumlu olmalı yazılar okunabilmeli ve modern yazı fontlarını her arayüzde olduğu gibi bu arayüzdede kullanılmalı  asıl sayfanın görünümü şöyle olmalı eski tip yazı fontları kullanılmalı arayüzünde genel tanımını şöyle istiyorum bir bilim kurgu filmi esintisi hacker arayüzü esintisi modern arayüzlerin birleşimi gibi bir şey istiyorum holografik tasarımlar animasyonalr istiyorum buna uygun şekilde düşünülmesini tasarlanmasını istiyorum fakat aynı tasarımı açık arkaplana uygun şekildede olmasını istiyorum o havayı hissettirmesini istiyorum marjinal bir tasarım olsun istiyorum 
+
+3. arayüz yine kullanıcı için fakat buradaki arayüz biraz farklı olacak yine aynı şekilde koyu ve beyaz temaları destekleyen bir tasarım istiyorum ama burada daha çok koyu temada soft renkler daha böyle kontrol bende hissiyatı değilde daha rahat mutluluk hissettiren bir yer olacak örneğin kartların kenarlarında çiçek detayları sarmaşık detayları güzel soft hoş gözüken zerafet içeren şeyler ön planda olmasını istiyorum. 
+bu kısım tamamen tailwind ve modern icon paletleri ile yapılacak gereksiz dosyalar kaldırılacak eğer mümkünse tüm bu adımları deneyip webde açıp kontrol et ve ona göre onayıma sun bu ilk adım değil 3 arayüz için 3 ayrı adımdı şimdi asıl backend kısımlarına geçiyorum oradada tek tek anlatmaya başlayacağım her bir adıma yine test ederek onaya göndereceğin metodu uygula 
+
+burada html içerisinde olan node çalıştırmadan tailwind kullan yeni uı ux standartlarına uygun olmasını istiyorum 
+
+bu adımlarda tüm oluşturulan görsel şeyler eğer birden fazla yerlere geliyorsa bu tasarımlar ayrı şekilde tutulacak örneğin birden fazla yanı tablo kullanılacaksa tasarım değiştirilebilir şekilde sayfa içerisinde değil moduler şekilde olmasını istiyorum 
+
+
+amaçlar ve görevlerden önce veritabanındaki eksikleri düzenlemen gereken ,silmen gereken şeyleri kontrol ederek yanlışlık yapmamak için bağlantılarını gözden geçirerek mümkün olduğunca az hata ile yapılmasını istiyorum 
+
+1.finans anlatımıyla başlayacağız finans kısmında gelir gider tarafı olacak en önce bu sayfalar için ileride gerekebilecek her bir veriyi düşünüp veritabanına ekle hepsini ilk adımda kullanmasakta genişletilebilir şekilde yapı olsun şimdi ben gelir ve giderlerimi bir tablo üstünde tutabileyim tablonun sağ tarafında olacak olan 2 buton olacak bu butonlardan bir tanesi ben excel verdiğim zaman mesela banka hesap dökümü verdiğim zaman tek tek eklemem gerekmesin diye içe aktarma kısmı olsun içe aktarma kısmında eklemeden hemen öncesi içinde bir ön izleme olsun burada kısa bir kontrol edebileyim gerekirse bazı kısımalrı düzeltebileyim bu butonun yanındaki buton ile gelir veya gideri ekleyebileyim bu giderleri hangi kasalardan çıkacağını hatta hangi projeden veya başka bir kategoriden geldi veya gitti seçebilecek kadar detaylı bir modal input formu istiyorum bu formda tek tek eklenecek şekilde olacak açıklama eklenebilecek 
+
+2.finans kısmındaki diğer bir olay alacak ve borç takibi olacak tanımlamalar kısmında eklenebilecek olan kişi veya firmalardan gelecek veya ödenecek olan miktarları ve ne zaman olacağıyla olan vadesini hatırlatacak bir şey istiyorum bunu daha sonrasında tanımlamalar kısmını tasarlarken bunları göz önünde bulundurman gererkiyor ve form elemanları yine gelir gider kısmındaki modal gibi detaylı olsun veritabanı tasarımınıda bu denli detaylı istiyorum geliştirilebilir şekilde olsun istiyorum 
+
+3.burada sisteme dahil olmayan kişilerle birlikte olan harcamalar mesela 4 kişi ortak bir sunucuya para ödeyeceksek ve hepsini ben ödeyip daha sonradan alacak şekilde 4 e bölmemi sağlayan bir şeyler bunu gelir gider veya borç alacak kısmına gömebilirsin verdiğim sadece örnek bu dahada genişletilebilir 
+
+
+bu kısma kadar olan yerleri özel olan 2 farklı arayüz için doğru şekilde tasarlansın uı ux gibi şeylere dikkat ederek tasarlansın 
+
+4. bir tane login sayfası tasarımı orada şifremi unuttum vs hiç bir şey olmayacak sadece güzel bir arayüz olacak şekilde login yapacak sadece mail veya nick ve şifre ile girilebilecek bir şey olacak veritabanında nick isim soy isim roles permissions created at ve update at kısımları olsun gerekiyorsa bu veritabanına ekstradan şeyler ekleyebilirsin 
+
+5. admin sayfasının tasarımı bittikten sonra users kısmı olacak burada kullanıcılar olacak ilk 3 kullanıcı silinemeyeccek ama düzenlenebilecek bu sayfada daha fazla kullanıcı eklenebilecek onlar silinebilecek 
+
+6.admin sayfasında aynı tasarımlara yakın şekilde olacak ama mantığı şu şekilde olan bir şey istiyorum log sistemi çok detaylı şekilde yapılması gerekiyor çünkü herşeye hakimiyet açısından bu önemli bir husus öncelikle log sistemi içerisinde olmasını gerektiğini düşündüğüm şeyler şunlar olacak giriş yapan kişiler giriş yapamayan yani mail veya şifreyi yanlış yazıp giremeyen session logları giriş yapmasada sayfayı açan kullanıcıların ip adresleri gelmesi gerekiyor sayfay giren kişi geri çıktıysa saece ip adresi eğer giriş denemsi yaptıysa bunun bilgileri eğer içeri girdiyse mail ve şifrelerin ve ip lerin veri olarak toplanması gerekiyor bu kısımda giriş ve diğer loglar ayrı ayrı olamyacak hepsi bir arada olacak diğer kısımlarda şunlar olacak finans kısmındaki tüm adımların ekleme güncelleme ve silme işlemlerinin tek tek logları aynı şekilde projeler , şifreler , finans , todo , not defteri , takvim ve kanban takip kısmı gibi her bir sayfanın gerekli olan tüm işlemlerini tutacak bir şey istiyorum burada yapay zeka insiyatif alabilir ama bunlarıda bana sormak kaydı ile alabilir bunumu yapim şunumu ypaim gibi şeyleri alarak olsun istiyorum 
+
+7.loglar kısmında bir süre sonra tüm veriler gelirse çok fazla kasar bunun önüne geçmek için şu şekilde yapıyoruz ilk sayfada sadece 10 tane veri çekiyoruz sayfa açıldıktan sonra altta eğer ekranın görüş açısı yetiyorsa daha fazlası azar azar kastırmadan gelecek ve scroll yapılırsa yani aşağı doğru inilirse yeni gösterilecek olan veriler teker teker yüklenebilir ama kastırmaması adına js ile desteklenebilir önceki veriler aşağı inerken kaldırılıp tekrar yukarı çıkarken gösterilebilir yani sayfayı bu kadar fazla veri hem sunucuyu hemde kullanıcın arayüzünü kastırmadan zorlamadan olabilecek en iyi çözüm ile bu yapılmalıdır 
+
+8. bir mesajlaşma sistemi olmasını istiyorum ve anlatmaya başlıyorum admin kullanıcısıda dahil olmak üzere herkes mesaj yazabilir ve kime mesaj yazdığını seçmelidir kullanıcılar mesajlaşırken arayüzü diğer arayüzlerden farklı olmalaıdır burada dm seçme listesi ve dm kısmı bulunmalıdır bir kullanıcı admine mesaj yazabilir ama admin cevap yazamaz admin 2 kullanıcı arasındaki sohbete dahil olabilir ama burada admin olduğu belli olması için admin buradaki mesaj kutularının rengi farklı olmalıdır bu sayfalarda kullanılacak olan teknoloji ajaxtır php nin sayfa yenileem gerekliliğini ortadan kaldırmak için burada yine log sistemine bağlı olan diğer sayfalarda olan detaylı log sisteminin buradada uygulanması gerekiyor admin kısmında bu yazışmalar bir yöneticiymiş gibi gözükmesi gerekiyor kullanıcı tarafında ise normal gözükmesi gerekiyor burada istediğim en önemli özellik ben başka bir sayfadayken bana bildirim göstersin ayrıyetten soldaki menüde kaç mesaş varsa +.. mesaj gibi bir mekanizma olsun ve eğer ben o sayfaya bakmıyorsam chromeda başka bir sekmedeysem veya alt tab da başka bir uygulamada isem bana bildirimlere izin verilsinmi sorulup verdiğimde bana windows bildirimleri göndersin ve tüm bu bildirimler için bir ses çıkartsın bu sesi ben seçmek istiyorum . eğer ben mesajlar sekmesinde açık bırakıp alt tab ile başka bir uygulamadayken mesaj gelirse bu yine bana mesaj göndersin . mesajlara okundu okunmadı bilgisi eklenin ig wp tg gibi uygulamalarda olduğu gibi 2 tik benzeri bier mekanizme olsun gönderilemediğinde yani sunucuda bu mesajı kontrol edecek bir yapı olacak orada yazı yazıyor ama veritabanına gönderilemediyse gönderilemedi hatası versin .
+
+9. not alma kısmı burada notionun mantığı gayet ideal buraya küçük çaplı bir notion not alma mekanizması kurulması gerekiyor yani iç page ler oluşturma todo oluşturma emoji ve background eklenebilen sayfalar sayfa geçmişi update geçmişi çöp kutusu notiondaki gibi /page /todo mantığının buradada olması 
+
+10.burada 2. kullanıcı için yani kız arkadaşım için bir şey istiyorum burada aslında 2 yer ve bu yerlerin altında 4 başlık vardır bunları tek tek anlatıyorum bunlarıda 10. maddenin içerisinde bunları yine tek tek yap 
+	1.burası kendi el işi örgü için olacak ilki post takvimi postları hazırlama paylaşma gibi şeyleri planlayabilecek bir alan 
+	2. burası postlardan reklamlardan paylaşımlardan veya herhangi bir yerden gelen kişilerin görüşmelerindeki notlar için bir yer örneğin bir telefon aldığında bunu unutma ihtimali yüksek oyüzden telefonla görüşme bittikten sonra bu görüşmeleri not alabilecek bir yer olması gerekiyor 
+	3.burada dönüşlerin izlenmelerin sayıları sipariş sayıları gibi analitik raporlar tutulacak burada hangi çanta daha çok tutuluyor hangi çanta daha az satın alınıyor beğenilmiyor vs vs gibi şeylerde olabilir 
+	4. 2. maddede bahsedilen şeylerin eğer bir süre varsa bunlar için bir timeline olacak burada siparişler içinde olacak siparişler 5 gün sonra bitecek 2 gün içinde siparişin taslağı hazırlanacak ... ... isimli müşteriye sorusuyla alakalı cevap pazartesiye kadar cevap verilecek gibi bir çok şey olacak burasının da tasarımını güzel yapılmasını istiyorum 
+	5. burası çantaların ve dahada önemlisi çanta bileşenlerinin tanımlanma sayfası olacak sırasıyla anlatıyorum mantık şu şkeilde ilerleyecek örneğin (yeşil ip , 'fotosu' , 50 metre ... vs. ) bu özellikler tutulacak burada ekstra olarak bu ipin veya başka bir bileşenin nereden alındığıyla alaklı tedarikçini işte ismi olur adresi olur telefon numarası mail adresi sanal mağaza linki vs vs şeyler tutulacak buradan sonrasında ise çanta tanımlamaları olacak çantalar tanımlanırken örneğin siyah daire çanta gibi bir çanta eklendi burada içinde olan bileşenler az önceki tanımlanan yerden seçilecek örneğin şu şekilde (siyah ip: 45 metre (burada stokda tutulmuş olacak aslında ne eksildi ne alınması gerekiyor gibi şeyler ana sayfada dashboardda rapor olarak verilebilir) 2 adet a zinçir türünden kullanıldı ) gibi şeyler olacak burada az öncede dediğim gibi eskilmiş veya bir sonraki çanta için yetişmeyeceğini programın hesap ettiği bir şeyi kontrol edip dashboard üzerinde haber verecek stok yenilemen gereken ürünler gibi bir şey ile burada tüm ürünlerin fiyatları tutulmalı özelliklede zam gelme ihtimaline karşı eski fiyatlarıda tutulmalı ama bu göz önünde olmamalı stok takibi yanında fiyatıda tutuması gerekiyor çünkü kar edip etmediğini veya ne kadar kar ettiğinide burada hesap etmesi gerekiyor mesela 100lü bir zincir paketini 200 tl ye aldıysa ve 1 tane çanta için 2 tane kullandıysa çantanın maaliyetini bir şekilde hesaplaması gerekiyor programın bunlara dikkat edelim lütfen ve eklenmesi gereken bir durum olursa bunu sorup eklemen iyi olur 
+	6.son olarak sipariş kısmı bu kısım birçok farklı ihtimal hesap edilip yapılması gerekiyor tek tek anlatıyorum öncelikle burada bir sayfada kart kart siparişler tutulacak bu siparişlerin kartlarında istediğim eklenebilir şeylerden hariç olarak net bi şekilde olmasını istediğim şey bir deadline barı yani 6 gün varsa bir siparişin söz verilen son tarihine ve 3 gün önce verildiyse sipariş tahmini olarak yüzde 33.3 gibi bir şey oluyor bunu bir bar ile gözükmesi gerekiyor bundan ayrı olarakta bir bar ile ilerleme ne kadar oldu bunun gözükmesi gerekiyor bunu neye göre yapacağını anlatayım hemen içinde bir yerde todo tarzında bir şey yapılacak örneğin şu şekilde (planlama yapılacak , ilk katman örülecek(2 saat ) , zincirler takılacak(30dk ) , astar dikilecek(5 saat) .... vs. ) bu tarz bir todo listesi olacak kaç tane todo olur ve bitirirse projede o kadar ilerledi olarak barda gözükmeli burada cartın bir kısmında saatleri hesap ederek örneğin todolarda yazan kalan saatleri hesap ederek 6 gün içinde günde 8 saat çalışarak bitirilebilir gibi öneriler vermeli bu bir günde 16 17 saat çalışamayacağı için fazla kalan saatlerde bir öneri olarak extradan gün için müşteriye haber ver gibi bir şey söylemeli program .
+
+
+
+11. yine finansa döneceğiz ama orada bişey unutmuşuz kasalar kısmı herkesin birden çok kasası olabilr bu kasalar örneğin nakit kasa altın birikim kasası euro kasa ziraat bankası enpara gibi şeyler olabilir bu kasalar arasında para dönüştürülebilir transfer edilebilir a kasasından dolar b kasasına tl olarak geçebilir bunlar veya ben diğer kullanıcının kasasına transfer yapabilirim kasalar ortak olabilir ben ve diğer kullanıcı ortak şekilde bu kasaya para ekleyebiliriz her bir kasa sadece 1 tane para türü tutabilir dolardan tl ye geçerken dolar nakit kasasından tl nakit kasasına geçmeli veya ben euro olarak diğer kullanıcıya tl olarak göndereceğimbenden euro olarak çıkıp kura uygun şekilde yolda değişebilsin gerekiyorsa bunu yaptığımda bana o anki kuru sorsun .
+
+12. proje takip kısmı istiyorum ben kullanıcı 1 için admin için değil burada ben projelerimi takip edebileyim geçmiş projelerimi görebileyim deadline ve ilerleme barı yine olsun bu şekilde genişletilebilir bir yapı kur buraya çünkü bu kısımla alakalı çok fazla böylede olsun şöylede olsun şeyleri söyleyeceğim 
+
+13.silme işlemi veritabanından silme olarak yapılmasın değiştirme ollsun tabloda bir tane sütun olur orada silindimi sütunu olsun silindiğinde burası değişsin ama veritabanında bulunsun gerçek anlamda silinmesin 
+
+14. mesajlar panelde gizli bir şekilde gizlenebilsin yani hem mesajlar gizli olsun hemde mesajları gizlediğimiz yer bu buton mesajları gizle gibi bir yazıda değilde güvenli mod yazan bir yazı olsun ama bu yazı öyle göz önünde olmasın buna tıklanınca mesajlar muhasebedeki projelerdeki ortak yapılan şeyler kaybolsun sağ alttan çıkan yazılarda aynı şekilde kaybolsun geri bu moddan çıkana kadar gözükmesin moddan çıktıktan sonra görünebilir ama bu güvenli modun butonu gizli bir yerde olmalı bunu düşünmedim ama güzel bir yere koy  
+
+15. soft temada sol üstteki logo kısmına 7 defa tıklayınca bir resim açılacak şekilde ayarla bu resmi ben sonradan sana vericem 
+
+16. 

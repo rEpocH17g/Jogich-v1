@@ -1,0 +1,17 @@
+/application/logs/*
+!/application/logs/index.html
+/application/cache/*
+!/application/cache/index.html
+/uploads/
+/upload/
+*.log
+*.tmp
+*.bak
+*.zip
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
